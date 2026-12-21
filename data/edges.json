@@ -1,0 +1,138 @@
+[
+  {
+    "id": "E1",
+    "to": "V2",
+    "weight": 1,
+    "bidirectional": true,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V1"
+  },
+  {
+    "id": "E2",
+    "to": "V3",
+    "weight": 1,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V1"
+  },
+  {
+    "id": "E3",
+    "to": "V7",
+    "weight": 1.5,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V2"
+  },
+  {
+    "id": "E4",
+    "to": "V4",
+    "weight": 0.6,
+    "bidirectional": true,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V3"
+  },
+  {
+    "id": "E5",
+    "to": "V6",
+    "weight": 0.9,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V3"
+  },
+  {
+    "id": "E6",
+    "to": "V5",
+    "weight": 0.3,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V4"
+  },
+  {
+    "id": "E7",
+    "to": "V10",
+    "weight": 0.8,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V5"
+  },
+  {
+    "id": "E8",
+    "to": "V10",
+    "weight": 0.9,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V6"
+  },
+  {
+    "id": "E9",
+    "to": "V8",
+    "weight": 0.3,
+    "bidirectional": true,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V7"
+  },
+  {
+    "id": "E10",
+    "to": "V9",
+    "weight": 1,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V8"
+  },
+  {
+    "id": "E11",
+    "to": "V13",
+    "weight": 1.8,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V9"
+  },
+  {
+    "id": "E12",
+    "to": "V11",
+    "weight": 0.4,
+    "bidirectional": true,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V10"
+  },
+  {
+    "id": "E13",
+    "to": "V12",
+    "weight": 0.5,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V10"
+  },
+  {
+    "id": "E14",
+    "to": "V12",
+    "weight": 0.4,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V11"
+  },
+  {
+    "id": "E15",
+    "to": "V13",
+    "weight": 0.4,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V12"
+  },
+  {
+    "id": "E16",
+    "to": "V14",
+    "weight": 0.5,
+    "bidirectional": false,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V12"
+  },
+  {
+    "id": "E17",
+    "to": "V14",
+    "weight": 0.6,
+    "bidirectional": true,
+    "source": "PDF slide 3 (diagram)",
+    "from": "V13"
+  }
+]
